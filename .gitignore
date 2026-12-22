@@ -1,0 +1,29 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Access-restricted raw archival spreadsheets and processed tables
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.xlsx
+*.xls
+*.csv
+
+# Generated tabular / borehole GeoJSON outputs & logs (recreated by main.py)
+outputs/*.xlsx
+outputs/*.log
+outputs/ghfdb_baseline_wells.geojson
+outputs/selected_wells*.geojson
